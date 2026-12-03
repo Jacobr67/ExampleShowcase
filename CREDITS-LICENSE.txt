@@ -1,0 +1,26 @@
+CREDITS AND LICENSE - Showcase Example 1.0.0 (example mod for EdenMods)
+=====================================================================
+
+AUTHOR
+- Showcase Example (code, 3D models, descriptors, sounds, documentation): Jacob Rasmussen.
+
+LICENSE
+- Showcase Example is released under the MIT License. Copyright (c) 2026 Jacob Rasmussen.
+  The full license text is in the LICENSE file in this folder (and in the source package).
+
+THIRD-PARTY SOFTWARE
+- None bundled in the mod. It requires EdenMods (Eden Mod Loader 0.7.2+), which bundles
+  ASM 9.7.1 under the BSD-3-Clause license (see CREDITS-LICENSE.txt in the loader download).
+- The source package contains the official ASM 9.7.1 jars (BSD-3-Clause) in tools/lib/, used only at
+  build time (checksums in tools/lib/SHA256SUMS).
+
+GAME CONTENT AND AFFILIATION
+- This unofficial community mod only works with a copy of the game that you already own.
+  It does not include, replace or redistribute any game files.
+- No Osaris Games files are included. No game files are copied, modified or redistributed.
+  All models are new models made for this mod. The sounds (sounds/chime.ogg, sounds/musicbox.ogg)
+  are synthesized from scratch (no recordings or samples); the tune is original.
+- At runtime the mod only references the game's own textures and sounds that are already in
+  your installation.
+- Unofficial community project for Eden Crafters. Not affiliated with, endorsed by or supported by Osaris Games.
+- All game content and trademarks belong to Osaris Games.

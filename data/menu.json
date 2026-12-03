@@ -1,0 +1,29 @@
+{
+  "_comment": "Build menu sections added by the loader. 'piece': mod:<descriptor file name>, #<uid>, or a game descriptor name (see logs\\registry-dump.tsv). 'like': a piece that is already in the normal build menu; its cost and unlock are copied, so the piece costs what the game piece costs. Several candidates: 'A|B' (first one found wins). 'costScale' multiplies that cost (rounded up, min 1 each). 'previewScale' only changes the build-menu preview size. 'name' / 'description' are shown in the build menu. The code (ShowcaseTab.java) moves these two sections into their own 'Showcase' tab and drops the 'Showcase: ' prefix.",
+  "categories": [
+    {
+      "category": "Showcase: Basics",
+      "insertBefore": "Blocks",
+      "entries": [
+        { "piece": "mod:showcase-glass-panel", "name": "Showcase Glass Panel", "like": "#1747251703|#2139427954",
+          "description": "Glass demo: a 2 x 2.5 m framed panel. The pane uses the game's glass rendering, so you can see through it. Costs like the game's Large Window." },
+        { "piece": "mod:showcase-platform", "name": "Showcase Platform", "like": "#124|#67581667", "costScale": 1.5,
+          "description": "Walkable surface demo: a raised 2 x 2 m deck with a ramp. Walk up the ramp onto the deck. While you hold one to build, it snaps next to platforms you already placed. Costs 1.5x a Platform." },
+        { "piece": "mod:showcase-big-sign", "name": "Showcase Big Sign", "like": "#132", "previewScale": 0.5714,
+          "description": "Game model and behaviour demo: the game's editable sign at 1.75x size. Use it to edit the text." }
+      ]
+    },
+    {
+      "category": "Showcase: Interactive",
+      "insertBefore": "Blocks",
+      "entries": [
+        { "piece": "mod:showcase-lamp", "name": "Showcase Lamp", "like": "#131|#88",
+          "description": "Interaction demo: use it to switch it on or off. The shade lights up, a real light turns on and a chime plays. The state is saved with your world." },
+        { "piece": "mod:showcase-fan", "name": "Showcase Fan", "like": "#88|#87",
+          "description": "Animation demo: use it to switch it on or off. The rotor speeds up and slows down smoothly. Speed is set in showcase.properties." },
+        { "piece": "mod:showcase-musicbox", "name": "Showcase Music Box", "like": "#90|#88",
+          "description": "Custom sound demo: use it to play or stop a little tune. The lid opens, the drum turns, and the tune gets louder as you walk closer." }
+      ]
+    }
+  ]
+}

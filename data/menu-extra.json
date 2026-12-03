@@ -1,0 +1,8 @@
+{
+  "_comment": "A second menu file (mod.json lists both). A category whose title already exists in the build menu (here the game's own 'Furnishings' section) gets the pieces appended; no second header is made.",
+  "category": "Furnishings",
+  "entries": [
+    { "piece": "mod:showcase-crate", "name": "Showcase Crate", "like": "#89",
+      "description": "Plain piece demo (no code): a 1 m crate with collision. Its frame follows your building colour. Costs like the game's Crate." }
+  ]
+}

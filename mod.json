@@ -1,0 +1,36 @@
+{
+  "_comment": "Showcase Example mod.json. Keys that start with _ are ignored by the loader (use them for notes). Only 'id' is required.",
+
+  "id": "example-showcase",
+  "_id": "Lowercase letters, digits, _ or -, max 40. Never change it once people use the mod: piece uids are made from it.",
+
+  "name": "Showcase Example",
+  "version": "1.0.0",
+  "author": "Jacob Rasmussen",
+  "description": "Example mod for modders: shows every loader feature. Own Showcase build tab, original models, glass, a walkable platform with a ramp, a lamp, a fan and a music box with custom sounds, placement snapping, a /showcase chat command and a config file.",
+  "_description": "Shown in the F8 mod menu.",
+
+  "loaderApi": 2,
+  "_loaderApi": "Highest loader API this mod needs. A loader with a lower API skips the mod (logged). API 2 = loader 0.7.0+.",
+
+  "minLoaderVersion": "0.7.2",
+  "_minLoaderVersion": "Informational only: the loader does not read it. ShowcaseMod.checkLoaderVersion() compares it with ModApi.loaderVersion() and logs a warning.",
+
+  "singleplayerOnly": true,
+
+  "gameBuild": ["be41d0ea44900656b1d3a60fe7a11c987a99dfae6a1a53f04749ef7200669d46"],
+  "_gameBuild": "SHA-256 of the game jar(s) this mod was made for, or [\"any\"]. On any other build the loader switches the mod off (logged). Needed here because the code uses obfuscated game classes that change with every game update.",
+
+  "loadAfter": [],
+  "_loadAfter": "Mod ids to load before this one (alias: dependencies). Missing ones are only a warning. Load order = these first, then alphabetical.",
+
+  "entrypoint": "example.showcase.ShowcaseMod",
+  "_entrypoint": "Class implementing edenmod.api.EdenMod. Every *.jar in the mod folder is on the mod's class path.",
+
+  "data": {
+    "models": ["data/models"],
+    "descriptors": ["data/descriptors"],
+    "menu": ["data/menu.json", "data/menu-extra.json"]
+  },
+  "_data": "Each entry may be one path or a list of paths, relative to the mod folder."
+}
