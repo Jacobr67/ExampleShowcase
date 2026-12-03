@@ -1,0 +1,14 @@
+build/
+build-classes/
+pkg/
+__pycache__/
+*.py[cod]
+*.class
+*.jar
+!tools/lib/*.jar
+.idea/
+.DS_Store
+# Build output
+pkg/EdenMods/mods/example-showcase/example-showcase.jar
+pkg/EdenMods/mods/example-showcase/data/models/
+node_modules/
